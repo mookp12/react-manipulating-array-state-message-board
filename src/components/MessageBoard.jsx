@@ -18,7 +18,7 @@ function MessageBoard() {
     setMessages(newMessages);
   };
 
-  const handleKeyPress = (e) => {
+  const handleKeyDown = (e) => {
     if (e.key === "Enter") {
       handleSubmit();
     }
@@ -36,7 +36,7 @@ function MessageBoard() {
             placeholder="Enter message here"
             value={inputValue}
             onChange={(e) => setInputValue(e.target.value)}
-            onKeyPress={handleKeyPress}
+            onKeyDown={handleKeyDown}
           />
         </label>
         <button className="submit-message-button" onClick={handleSubmit}>
